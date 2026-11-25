@@ -1,0 +1,17 @@
+{
+  "STS2_CYNO_RELIC_INCOMPLETE_SPIRIT.title": "Incomplete Spirit",
+  "STS2_CYNO_RELIC_INCOMPLETE_SPIRIT.description": "At the start of each turn, gain 1 Possession.",
+  "STS2_CYNO_RELIC_INCOMPLETE_SPIRIT.flavor": "",
+  "STS2_CYNO_RELIC_COMPLETE_SPIRIT.title": "Mending Spirit",
+  "STS2_CYNO_RELIC_COMPLETE_SPIRIT.description": "At the start of each turn, gain 1 Possession. At the start of combat, gain 2 Possession.",
+  "STS2_CYNO_RELIC_COMPLETE_SPIRIT.flavor": "",
+  "STS2_CYNO_RELIC_SECRET_TOME_BOX.title": "Secret Tome Box",
+  "STS2_CYNO_RELIC_SECRET_TOME_BOX.description": "At the start of each turn, draw 1 additional card. It costs 1 less this turn.",
+  "STS2_CYNO_RELIC_SECRET_TOME_BOX.flavor": "",
+  "STS2_CYNO_RELIC_BRIEFCASE.title": "Briefcase",
+  "STS2_CYNO_RELIC_BRIEFCASE.description": "At the end of your turn, Retain up to 2 cards. Gain 1 temporary Dexterity next turn per card chosen.",
+  "STS2_CYNO_RELIC_BRIEFCASE.flavor": "",
+  "STS2_CYNO_RELIC_SPIRIT_FRAGMENT.title": "Spirit Fragment",
+  "STS2_CYNO_RELIC_SPIRIT_FRAGMENT.description": "Whenever you enter an extra turn, gain 2 Possession.",
+  "STS2_CYNO_RELIC_SPIRIT_FRAGMENT.flavor": ""
+}

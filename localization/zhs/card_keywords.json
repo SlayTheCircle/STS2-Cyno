@@ -1,0 +1,8 @@
+{
+  "STS2_CYNO_KEYWORD_TIMING.title": "时机",
+  "STS2_CYNO_KEYWORD_TIMING.description": "打出牌之前，时机恰好等于记述值时触发。打出任意牌后时机增加1，超过4时减4。",
+  "STS2_CYNO_KEYWORD_JUSTICE.title": "正法",
+  "STS2_CYNO_KEYWORD_JUSTICE.description": "打出此牌不增加时机。时机至少达到记述值时触发额外效果。",
+  "STS2_CYNO_KEYWORD_POSSESSION.title": "凭依",
+  "STS2_CYNO_KEYWORD_POSSESSION.description": "回合结束时消耗8层进行额外回合，获得10临时力量与敏捷、额外抽2张与1能量。此回合无视时机和正法条件，结束后时机重置为1。"
+}

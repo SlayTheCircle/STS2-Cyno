@@ -1,0 +1,17 @@
+{
+  "STS2_CYNO_RELIC_INCOMPLETE_SPIRIT.title": "残缺的跋灵",
+  "STS2_CYNO_RELIC_INCOMPLETE_SPIRIT.description": "每个回合开始时，获得1层凭依。",
+  "STS2_CYNO_RELIC_INCOMPLETE_SPIRIT.flavor": "",
+  "STS2_CYNO_RELIC_COMPLETE_SPIRIT.title": "趋于完整的跋灵",
+  "STS2_CYNO_RELIC_COMPLETE_SPIRIT.description": "每个回合开始时，获得1层凭依。战斗开始时，获得2层凭依。",
+  "STS2_CYNO_RELIC_COMPLETE_SPIRIT.flavor": "",
+  "STS2_CYNO_RELIC_SECRET_TOME_BOX.title": "秘典之盒",
+  "STS2_CYNO_RELIC_SECRET_TOME_BOX.description": "每回合开始时，额外抽1张牌。该牌本回合费用下降1。",
+  "STS2_CYNO_RELIC_SECRET_TOME_BOX.flavor": "",
+  "STS2_CYNO_RELIC_BRIEFCASE.title": "公文包",
+  "STS2_CYNO_RELIC_BRIEFCASE.description": "回合结束时，可以保留至多2张手牌。每保留1张，下回合获得1点临时敏捷。",
+  "STS2_CYNO_RELIC_BRIEFCASE.flavor": "",
+  "STS2_CYNO_RELIC_SPIRIT_FRAGMENT.title": "跋灵残片",
+  "STS2_CYNO_RELIC_SPIRIT_FRAGMENT.description": "进入额外回合时，凭依2。",
+  "STS2_CYNO_RELIC_SPIRIT_FRAGMENT.flavor": ""
+}

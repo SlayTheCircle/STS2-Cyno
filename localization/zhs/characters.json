@@ -1,0 +1,18 @@
+{
+  "STS2_CYNO_CHARACTER_CYNO.title": "赛诺",
+  "STS2_CYNO_CHARACTER_CYNO.titleObject": "赛诺",
+  "STS2_CYNO_CHARACTER_CYNO.description": "前来高塔审判罪孽的大风纪官。",
+  "STS2_CYNO_CHARACTER_CYNO.unlockText": "安装后即可游玩。",
+  "STS2_CYNO_CHARACTER_CYNO.aromaPrinciple": "",
+  "STS2_CYNO_CHARACTER_CYNO.bestiaryQuote": "尚未书写。",
+  "STS2_CYNO_CHARACTER_CYNO.cardsModifierTitle": "",
+  "STS2_CYNO_CHARACTER_CYNO.cardsModifierDescription": "",
+  "STS2_CYNO_CHARACTER_CYNO.eventDeathPrevention": "",
+  "STS2_CYNO_CHARACTER_CYNO.goldMonologue": "",
+  "STS2_CYNO_CHARACTER_CYNO.possessiveAdjective": "他的",
+  "STS2_CYNO_CHARACTER_CYNO.pronounObject": "他",
+  "STS2_CYNO_CHARACTER_CYNO.pronounPossessive": "他的",
+  "STS2_CYNO_CHARACTER_CYNO.pronounSubject": "他",
+  "STS2_CYNO_CHARACTER_CYNO.banter.alive.endTurnPing": "该我了。",
+  "STS2_CYNO_CHARACTER_CYNO.banter.dead.endTurnPing": "……交给你了。"
+}

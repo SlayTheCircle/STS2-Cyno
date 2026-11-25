@@ -1,0 +1,8 @@
+{
+  "STS2_CYNO_KEYWORD_TIMING.title": "Timing",
+  "STS2_CYNO_KEYWORD_TIMING.description": "Triggers when Timing before play equals the stated value. Playing a card advances Timing by 1, wrapping after 4.",
+  "STS2_CYNO_KEYWORD_JUSTICE.title": "Justice",
+  "STS2_CYNO_KEYWORD_JUSTICE.description": "This card does not advance Timing. Its bonus triggers when Timing is at least the stated value.",
+  "STS2_CYNO_KEYWORD_POSSESSION.title": "Possession",
+  "STS2_CYNO_KEYWORD_POSSESSION.description": "Spend 8 at turn end for an extra turn with 10 temporary Strength and Dexterity, 2 extra cards and 1 extra Energy. All Timing and Justice conditions succeed. Reset Timing to 1 afterward."
+}

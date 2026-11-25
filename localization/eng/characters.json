@@ -1,0 +1,18 @@
+{
+  "STS2_CYNO_CHARACTER_CYNO.title": "Cyno",
+  "STS2_CYNO_CHARACTER_CYNO.titleObject": "Cyno",
+  "STS2_CYNO_CHARACTER_CYNO.description": "The General Mahamatra comes to judge the sins of the Spire.",
+  "STS2_CYNO_CHARACTER_CYNO.unlockText": "Available once installed.",
+  "STS2_CYNO_CHARACTER_CYNO.aromaPrinciple": "",
+  "STS2_CYNO_CHARACTER_CYNO.bestiaryQuote": "Not yet written.",
+  "STS2_CYNO_CHARACTER_CYNO.cardsModifierTitle": "",
+  "STS2_CYNO_CHARACTER_CYNO.cardsModifierDescription": "",
+  "STS2_CYNO_CHARACTER_CYNO.eventDeathPrevention": "",
+  "STS2_CYNO_CHARACTER_CYNO.goldMonologue": "",
+  "STS2_CYNO_CHARACTER_CYNO.possessiveAdjective": "his",
+  "STS2_CYNO_CHARACTER_CYNO.pronounObject": "him",
+  "STS2_CYNO_CHARACTER_CYNO.pronounPossessive": "his",
+  "STS2_CYNO_CHARACTER_CYNO.pronounSubject": "he",
+  "STS2_CYNO_CHARACTER_CYNO.banter.alive.endTurnPing": "My turn.",
+  "STS2_CYNO_CHARACTER_CYNO.banter.dead.endTurnPing": "...it's up to you."
+}
