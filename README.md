@@ -2,13 +2,13 @@
 
 [English](README.en.md)
 
-《杀戮尖塔 2》的赛诺角色模组，正在按完整原案制作。当前实现与限制见 [STATUS.md](STATUS.md)。
+赛诺围绕时机、正法和凭依构筑。把握出牌时机可触发额外效果。首发包含 86 张主卡、5 件遗物和 3 种药水。
 
 游戏支持仅跟随官方稳定版与 Beta 分支各自的最新版，不为旧版本提供 LTS 或持续兼容维护。支持政策见[版本与兼容约定](docs/dev/versioning.md)。
 
-## 当前交付状态
+## 获取与安装
 
-本项目仍在制作中，尚无正式安装包、工坊物品或Release。源码、双语文本及设计输入已在本工程内，进度与验证边界见 [STATUS](STATUS.md)。完整安装包必须包含DLL、PCK及对应清单，全部内容和素材完成后再构建；单独DLL只用于开发验证。
+先安装 [RitsuLib 0.6.16 或更高版本](https://github.com/BAKAOLC/STS2-RitsuLib/releases)。关闭游戏，从 [GitHub Release](https://github.com/SlayTheCircle/STS2-Cyno/releases/tag/v0.1.0) 下载对应分支的安装包，将压缩包内的 `STS2-Cyno/` 放入游戏的 `mods/` 目录。正式版 0.111.1 选 `game-0.111.1.zip`，Beta 0.114.0 选 `game-0.114.0.zip`。已有旧版时，先将旧目录移出 `mods/`。
 
 ## 开发
 

@@ -2,6 +2,21 @@
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-01
+
+### 赛诺 / Cyno
+
+赛诺围绕时机、正法和凭依构筑。把握出牌时机可触发额外效果。首发包含 86 张主卡、5 件遗物和 3 种药水。
+
+Cyno's cards reward careful timing and interact with his Justice cards and Possession mechanic. Includes 86 main cards, five relics and three potions.
+
+### 兼容 / Compatibility
+
+- 正式版 0.111.1 与 Beta 0.114.0 均需 RitsuLib 0.6.16 或更高版本。
+- Both targets require RitsuLib 0.6.16 or newer. Optional Random Foreseer support was tested with 0.13.21 on stable and 0.17.1 on beta.
+
+## [Pre-release history]
+
 ### Mirror feedback · 2026-11-17
 
 - 落实15张卡的平衡性调整，限制永久属性、无限消耗和凭依资源链，同时保留审判威严、万全准备与点到为止等节奏补偿。

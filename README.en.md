@@ -2,13 +2,13 @@
 
 [简体中文](README.md)
 
-A Cyno mod for Slay the Spire 2. See [STATUS.md](STATUS.md) for implemented state and limits.
+Cyno's cards reward careful timing and interact with his Justice cards and Possession mechanic. Includes 86 main cards, five relics and three potions.
 
 Support follows only the latest version of each official game branch (stable and beta); older versions receive no LTS or ongoing compatibility maintenance. See the [versioning policy](docs/dev/versioning.md).
 
-## Current delivery state
+## Installation
 
-This mod is still under development. No installable release or Workshop item has been published. See [STATUS.md](STATUS.md) for current coverage and validation limits. A complete package requires the DLL, PCK, and matching manifest; compiling the DLL alone is a development check.
+Install [RitsuLib 0.6.16 or newer](https://github.com/BAKAOLC/STS2-RitsuLib/releases) and close the game. Download the ZIP ending in `game-0.111.1.zip` for stable 0.111.1 or `game-0.114.0.zip` for beta 0.114.0 from the [GitHub Release](https://github.com/SlayTheCircle/STS2-Cyno/releases/tag/v0.1.0). Place the included `STS2-Cyno/` folder under the game’s `mods/` directory. Move any previous copy outside `mods/` first.
 
 ## Development
 
