@@ -2,6 +2,14 @@
 
 > 支持政策：稳定版与 Beta 均只追各自最新版，无旧版 LTS。下文旧版本与双目标内容仅记录当时的构建／验收范围，不构成持续兼容承诺；详见[版本与兼容约定](docs/dev/versioning.md)。
 
+## 2026-12-20 · Stable 0.111.1 与 Beta 0.115.0 兼容适配
+
+清单版本提升至 **0.1.1**，默认游戏引用升级为 **0.115.0**，两版均要求 RitsuLib **0.6.24**。Stable **0.111.1** 配 compat **0.111.0**，Beta **0.115.0** 沿用 RitsuLib **0.114.0** ABI 基线（`scripts/dev-env.sh` 改为读取 `scripts/release/targets.json` 校验配对关系）。
+
+Beta 0.115.0 下的 `STS2-Cyno.csproj` 同时定义 `MOD_GAME_0114_0` 与 `MOD_GAME_0115_0`，可选 Random Foreseer 适配器已更新至 **0.20.x**（绑定 `InCombat.CombatActionPredictionProjection` 及 `(CardModel, Creature, bool)` 签名）；Stable 保持 **0.13.21+**。
+
+环境预检、源码检查、Beta 0.115.0 与 Stable 0.111.1 双目标 DLL 编译及 Loader 编译均通过（0 警告、0 错误）。LoaderProbe 对 0.115.0 与 0.111.1 均通过变体选择、缺模型对照及旧依赖（0.6.23）拒绝，各发现 **142** 个赛诺模型。`ContentContracts` 4 项 Python 测试与 `ContentExamples`（0 警告、0 错误）均通过。未执行 Godot PCK 打包、游戏内验收、提交或发布。
+
 ## 2026-12-01 · Steam 工坊首发提交
 
 SteamCMD 已成功提交 [Steam 工坊物品 3849033636](https://steamcommunity.com/sharedfiles/filedetails/?id=3849033636)。工坊内容取自 GitHub v0.1.0 的双版本包，并随首发提交了封面、中英简介和变更说明。

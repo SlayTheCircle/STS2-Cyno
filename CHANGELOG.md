@@ -2,6 +2,21 @@
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-20
+
+### 工坊摘要 / Workshop summary
+
+适配游戏 Beta 0.115.0、RitsuLib 0.6.24+ 与 Random Foreseer 0.20.x，保留正式版 0.111.1 支持。
+
+Adapt for game Beta 0.115.0, RitsuLib 0.6.24+, and Random Foreseer 0.20.x while keeping stable 0.111.1 support.
+
+### 兼容 / Compatibility
+
+- Beta 目标更新为 0.115.0（沿用 RitsuLib compat 0.114.0 基线），正式版目标保持 0.111.1（compat 0.111.0），最低依赖更新为 RitsuLib 0.6.24。
+- Target Beta 0.115.0 (using the RitsuLib compat 0.114.0 ABI baseline) alongside Stable 0.111.1 (compat 0.111.0), and require RitsuLib 0.6.24 or newer.
+- Beta 0.115.0 的可选 Random Foreseer 适配更新至 0.20.x（`Predict` 返回 `CombatActionPredictionProjection` 并增加 `bool` 参数）；正式版保持 0.13.21+。
+- Update the optional Random Foreseer adapter on Beta 0.115.0 to 0.20.x (`Predict` returning `CombatActionPredictionProjection` with an added `bool` parameter); stable remains at 0.13.21+.
+
 ## [0.1.0] - 2026-12-01
 
 ### 赛诺 / Cyno
